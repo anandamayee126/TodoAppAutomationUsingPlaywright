@@ -1,0 +1,7 @@
+<suite name="TodoPlaywrightJava">
+	<test name="tests">
+		<classes>
+			<class name="tests.TodoTests" />
+		</classes>
+	</test>
+</suite>

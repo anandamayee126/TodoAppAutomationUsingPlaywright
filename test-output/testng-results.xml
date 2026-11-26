@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-26T16:43:11 IST" name="Default suite" finished-at="2026-11-26T16:44:16 IST" duration-ms="65046">
+    <groups>
+    </groups>
+    <test started-at="2026-11-26T16:43:11 IST" name="Default test" finished-at="2026-11-26T16:44:16 IST" duration-ms="65046">
+      <class name="tests.TodoTests">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:11 IST" name="setUp" finished-at="2026-11-26T16:43:21 IST" duration-ms="9784" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.TodoTests.clickReactLink()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="clickReactLink()[pri:1, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:21 IST" name="clickReactLink" finished-at="2026-11-26T16:43:22 IST" duration-ms="1346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickReactLink -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:22 IST" name="tearDown" finished-at="2026-11-26T16:43:23 IST" duration-ms="860" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickReactLink status=SUCCESS method=TodoTests.clickReactLink()[pri:1, instance:tests.TodoTests@5b1669c0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:23 IST" name="setUp" finished-at="2026-11-26T16:43:28 IST" duration-ms="4783" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.TodoTests.addTask()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addTask()[pri:2, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:28 IST" name="addTask" finished-at="2026-11-26T16:43:32 IST" duration-ms="3422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addTask -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:32 IST" name="tearDown" finished-at="2026-11-26T16:43:32 IST" duration-ms="69" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addTask status=SUCCESS method=TodoTests.addTask()[pri:2, instance:tests.TodoTests@5b1669c0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:32 IST" name="setUp" finished-at="2026-11-26T16:43:36 IST" duration-ms="4690" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.TodoTests.editTask()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="editTask()[pri:3, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:36 IST" name="editTask" finished-at="2026-11-26T16:43:44 IST" duration-ms="7919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editTask -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:44 IST" name="tearDown" finished-at="2026-11-26T16:43:44 IST" duration-ms="62" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=editTask status=SUCCESS method=TodoTests.editTask()[pri:3, instance:tests.TodoTests@5b1669c0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:44 IST" name="setUp" finished-at="2026-11-26T16:43:50 IST" duration-ms="6173" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.TodoTests.doneTask()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="doneTask()[pri:4, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:50 IST" name="doneTask" finished-at="2026-11-26T16:43:55 IST" duration-ms="4468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doneTask -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:55 IST" name="tearDown" finished-at="2026-11-26T16:43:55 IST" duration-ms="56" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=doneTask status=SUCCESS method=TodoTests.doneTask()[pri:4, instance:tests.TodoTests@5b1669c0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:43:55 IST" name="setUp" finished-at="2026-11-26T16:44:00 IST" duration-ms="5179" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.TodoTests.countTaskInEachTab()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="countTaskInEachTab()[pri:5, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:44:00 IST" name="countTaskInEachTab" finished-at="2026-11-26T16:44:16 IST" duration-ms="16064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countTaskInEachTab -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TodoTests@5b1669c0]" started-at="2026-11-26T16:44:16 IST" name="tearDown" finished-at="2026-11-26T16:44:16 IST" duration-ms="51" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=countTaskInEachTab status=SUCCESS method=TodoTests.countTaskInEachTab()[pri:5, instance:tests.TodoTests@5b1669c0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TodoTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
