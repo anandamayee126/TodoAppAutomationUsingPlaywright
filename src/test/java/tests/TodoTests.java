@@ -36,13 +36,22 @@ public class TodoTests extends TodoBaseTest{
 		homepage.doneTask("Sleep");
 	}
 	@Test(priority=5)
+	public void deleteTask() {
+		TodoHomePage homepage = new TodoHomePage(page);
+		homepage.clickReactLink();
+		homepage.addTask("Sleep");
+		homepage.deleteTask("Sleep");
+	}
+	@Test(priority=6)
 	public void countTaskInEachTab() {
 		TodoHomePage homepage = new TodoHomePage(page);
 		homepage.clickReactLink();
 		homepage.addTask("Automation");
-		homepage.addTask("Leran Playwright");
+		homepage.addTask("Learn Playwright");
 		homepage.addTask("Sleep");
 		homepage.doneTask("Sleep");
-		homepage.checkAllTabCount();
+		homepage.clickBtns("Active", 2);
+		homepage.clickBtns("Completed", 1);
+		homepage.clickBtns("All", 3);
 	}
 }

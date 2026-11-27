@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>tests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/2/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>4/1/1</td>
 </tr><tr>
-<td>Started on:</td><td>Thu Nov 26 16:21:36 IST 2026</td>
+<td>Started on:</td><td>Fri Nov 27 11:28:40 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>20 seconds (20642 ms)</td>
+<tr><td>Total time:</td><td>72 seconds (72315 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,130 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.TodoTests.tearDown()'><b>tearDown</b><br>Test class: tests.TodoTests<br>Parameters: [TestResult name=deleteTask status=FAILURE method=TodoTests.deleteTask()[pri:5, instance:tests.TodoTests@46cdf8bd] output={null}]</td>
+<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1285)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1250)
+	at utils.TodoScreenshotUtil.takeScreenshot(TodoScreenshotUtil.java:13)
+	at base.TodoBaseTest.tearDown(TodoBaseTest.java:44)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:308)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 36 more
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace219812012", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace219812012'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1285)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1250)
+	at utils.TodoScreenshotUtil.takeScreenshot(TodoScreenshotUtil.java:13)
+	at base.TodoBaseTest.tearDown(TodoBaseTest.java:44)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:308)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 36 more
+</pre></div></td>
+<td>0</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.TodoTests.tearDown()'><b>tearDown</b><br>Test class: tests.TodoTests</td>
+<td></td>
+<td>0</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+<tr>
+<td title='tests.TodoTests.setUp()'><b>setUp</b><br>Test class: tests.TodoTests</td>
+<td></td>
+<td>0</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-failed'>
 <tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,15 +200,61 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.TodoTests.clickReactLink()'><b>clickReactLink</b><br>Test class: tests.TodoTests</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;com.microsoft.playwright.Page.click(String)&quot; because &quot;this.page&quot; is null
-	at pages.TodoHomePage.clickReactLink(TodoHomePage.java:23)
-	at tests.TodoTests.clickReactLink(TodoTests.java:14)
+<td title='tests.TodoTests.deleteTask()'><b>deleteTask</b><br>Test class: tests.TodoTests</td>
+<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at rewriteErrorForClosedTarget (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:13162:14)
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20526:15)
+}
+Call log:
+-   - waiting for locator(&quot;//label[text()=Sleep]/..//button&quot;)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:453)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:444)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:407)
+	at com.microsoft.playwright.Locator.hover(Locator.java:4244)
+	at pages.TodoHomePage.deleteTask(TodoHomePage.java:65)
+	at tests.TodoTests.deleteTask(TodoTests.java:43)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1910896157", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1910896157'><pre>java.lang.NullPointerException: Cannot invoke &quot;com.microsoft.playwright.Page.click(String)&quot; because &quot;this.page&quot; is null
-	at pages.TodoHomePage.clickReactLink(TodoHomePage.java:23)
-	at tests.TodoTests.clickReactLink(TodoTests.java:14)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at rewriteErrorForClosedTarget (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:13162:14)
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20526:15)
+}
+Call log:
+-   - waiting for locator(&quot;//label[text()=Sleep]/..//button&quot;)
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:308)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 33 more
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace466319810", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace466319810'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at rewriteErrorForClosedTarget (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:13162:14)
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20526:15)
+}
+Call log:
+-   - waiting for locator(&quot;//label[text()=Sleep]/..//button&quot;)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:453)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:444)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:407)
+	at com.microsoft.playwright.Locator.hover(Locator.java:4244)
+	at pages.TodoHomePage.deleteTask(TodoHomePage.java:65)
+	at tests.TodoTests.deleteTask(TodoTests.java:43)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -111,23 +281,119 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at rewriteErrorForClosedTarget (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:13162:14)
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20526:15)
+}
+Call log:
+-   - waiting for locator(&quot;//label[text()=Sleep]/..//button&quot;)
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:308)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 33 more
 </pre></div></td>
-<td>0</td>
-<td>tests.TodoTests@750e2b97</td></tr>
+<td>25</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
 <tr>
 <td title='tests.TodoTests.addTask()'><b>addTask</b><br>Test class: tests.TodoTests</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;com.microsoft.playwright.Page.fill(String, String)&quot; because &quot;this.page&quot; is null
-	at pages.TodoHomePage.addTask(TodoHomePage.java:27)
-	at tests.TodoTests.addTask(TodoTests.java:20)
+<td></td>
+<td>3</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+<tr>
+<td title='tests.TodoTests.editTask()'><b>editTask</b><br>Test class: tests.TodoTests</td>
+<td></td>
+<td>7</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+<tr>
+<td title='tests.TodoTests.clickReactLink()'><b>clickReactLink</b><br>Test class: tests.TodoTests</td>
+<td></td>
+<td>1</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+<tr>
+<td title='tests.TodoTests.doneTask()'><b>doneTask</b><br>Test class: tests.TodoTests</td>
+<td></td>
+<td>4</td>
+<td>tests.TodoTests@46cdf8bd</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.TodoTests.countTaskInEachTab()'><b>countTaskInEachTab</b><br>Test class: tests.TodoTests</td>
+<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1285)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1250)
+	at utils.TodoScreenshotUtil.takeScreenshot(TodoScreenshotUtil.java:13)
+	at base.TodoBaseTest.tearDown(TodoBaseTest.java:44)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace13643661", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace13643661'><pre>java.lang.NullPointerException: Cannot invoke &quot;com.microsoft.playwright.Page.fill(String, String)&quot; because &quot;this.page&quot; is null
-	at pages.TodoHomePage.addTask(TodoHomePage.java:27)
-	at tests.TodoTests.addTask(TodoTests.java:20)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:308)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 36 more
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1273895132", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1273895132'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1285)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1250)
+	at utils.TodoScreenshotUtil.takeScreenshot(TodoScreenshotUtil.java:13)
+	at base.TodoBaseTest.tearDown(TodoBaseTest.java:44)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
@@ -150,9 +416,22 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;TargetClosedError
+  stack=&apos;TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\ANANDA~1\AppData\Local\Temp\playwright-java-11945350125218955702\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:308)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 36 more
 </pre></div></td>
 <td>0</td>
-<td>tests.TodoTests@750e2b97</td></tr>
+<td>tests.TodoTests@46cdf8bd</td></tr>
 </table><p>
 </body>
 </html>

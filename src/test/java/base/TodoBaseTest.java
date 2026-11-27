@@ -49,9 +49,9 @@ public class TodoBaseTest {
 		    test.skip("Test skipped");
 		}
 		extent.flush();
-//		if(browser!=null)
-//			browser.close();
-//		if(playwright!=null)
-//			playwright.close();
+		if(browser!=null)
+			browser.close();
+		if(playwright!=null)
+			playwright.close();
 	}
 }

@@ -1,7 +1,11 @@
 <suite name="TodoPlaywrightJava">
 	<test name="tests">
 		<classes>
-			<class name="tests.TodoTests" />
+			<class name="tests.TodoTests">
+				<method>
+					<include name="deleteTask" />
+				</method>
+			</class>
 		</classes>
 	</test>
 </suite>

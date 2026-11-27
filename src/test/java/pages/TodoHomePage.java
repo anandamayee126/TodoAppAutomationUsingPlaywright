@@ -1,5 +1,7 @@
 package pages;
 
+import java.util.List;
+
 import org.testng.Assert;
 
 import com.microsoft.playwright.Locator;
@@ -45,28 +47,11 @@ public class TodoHomePage extends TodoBaseTest {
 		page.getByRole(AriaRole.LISTITEM).filter(new Locator.FilterOptions().setHasText(doneTaskName)).getByTestId("todo-item-toggle").check();
 		
 	}
-	public void checkAllTabCount() {
-		page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Active")).click();
+	
+	public void clickBtns(String btnName, int count) {
+		page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName(btnName)).click();
 	      int count1= page.locator(listLocator).count();
-	      if(count1==2) {
-	    	  Assert.assertTrue(true);
-	    	 
-	      }
-	      else {
-	    	  Assert.assertTrue(false);
-	      }
-	      page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Completed")).click();
-	      int count2= page.locator(listLocator).count();
-	      if(count2==1) {
-	    	  Assert.assertTrue(true);
-	    	 
-	      }
-	      else {
-	    	  Assert.assertTrue(false);
-	      }
-	      page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("All")).click();
-	      int count3= page.locator(listLocator).count();
-	      if(count3==3) {
+	      if(count1==count) {
 	    	  Assert.assertTrue(true);
 	    	 
 	      }
@@ -74,5 +59,11 @@ public class TodoHomePage extends TodoBaseTest {
 	    	  Assert.assertTrue(false);
 	      }
 	}
-
+	
+	public void deleteTask(String taskName) {
+		String deleteTaskLocator="//label[text()='"+taskName+"']/..//button";
+		String taskLocator="//label[text()='"+taskName+"']";
+		page.locator(taskLocator).click();
+		page.locator(deleteTaskLocator).click();
+	}
 }

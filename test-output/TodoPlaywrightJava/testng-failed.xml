@@ -5,9 +5,9 @@
     <classes>
       <class name="tests.TodoTests">
         <methods>
+          <include name="deleteTask"/>
           <include name="setUp"/>
-          <include name="clickReactLink"/>
-          <include name="addTask"/>
+          <include name="countTaskInEachTab"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- tests.TodoTests -->
